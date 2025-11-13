@@ -1,0 +1,21 @@
+{
+  "name": "n-square-architectures",
+  "version": "1.0.0",
+  "description": "Official website for N Square Architectures - A modern architectural firm",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 3000 -o",
+    "dev": "npx http-server -p 3000 -o"
+  },
+  "keywords": [
+    "architecture",
+    "portfolio",
+    "website"
+  ],
+  "author": "N Square Architectures",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
+
